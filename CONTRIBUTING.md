@@ -94,7 +94,7 @@ Optional SemVer prerelease (`0.1.0-alpha.1`, `0.1.0-beta.1`, `0.1.0-rc.1`) is va
 
 ## Utility Scripts
 
-Automation lives under `utils/` (synced from [maksit-repoutils](https://git.maks-it.com/MAKS-IT/maksit-repoutils) via `Update-RepoUtils`). Product-specific settings are in each engine’s `scriptSettings.json`.
+Automation lives under `utils/` (synced from [maksit-repoutils](https://git.maks-it.com/MAKS-IT/maksit-repoutils) via `Update-RepoUtils`). Product-specific settings are in each engine's `scriptSettings.json`.
 
 ### Run tests and coverage badges
 
