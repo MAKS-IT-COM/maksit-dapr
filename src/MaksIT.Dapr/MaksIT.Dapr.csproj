@@ -8,7 +8,7 @@
 
     <!-- NuGet package metadata -->
     <PackageId>MaksIT.Dapr</PackageId>
-    <Version>2.2.8</Version>
+    <Version>2.2.9</Version>
     <Authors>Maksym Sadovnychyy</Authors>
     <Company>MAKS-IT</Company>
     <Product>MaksIT.Dapr</Product>
@@ -26,7 +26,7 @@
     <PackageReference Include="Dapr.AspNetCore" Version="1.19.0" />
     <PackageReference Include="Dapr.Workflow" Version="1.19.0" />
     <PackageReference Include="MaksIT.Core" Version="1.6.19" />
-    <PackageReference Include="MaksIT.Results" Version="2.1.4" />
+    <PackageReference Include="MaksIT.Results" Version="2.1.5" />
   </ItemGroup>
 
   <ItemGroup>
@@ -36,5 +36,6 @@
   </ItemGroup>
 
 </Project>
+
 
 
